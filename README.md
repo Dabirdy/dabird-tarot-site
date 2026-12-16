@@ -6,7 +6,7 @@ A small static website for DaBird Tarot. It's plain HTML and CSS: no frameworks,
 
 | File | What it is |
 |---|---|
-| `index.html` | Home page (the landing page for the $22 voice reading) |
+| `index.html` | Home page (the landing page for the $33 Divine Love Reading) |
 | `what-is-a-voice-note-tarot-reading.html` | Guide article 1 |
 | `questions-to-ask-tarot-about-love.html` | Guide article 2 |
 | `404.html` | "Page not found" page |
