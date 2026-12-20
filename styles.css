@@ -283,6 +283,32 @@ nav { display: flex; align-items: center; gap: 1.4rem; }
 .article-cta .btn { margin: .4rem 0 1rem; }
 @media (min-width: 48rem) { .article-cta { padding: 2.5rem 2.75rem; } }
 
+/* ---------- tarot card meanings ---------- */
+.card-figure { margin: 0 auto 2rem; max-width: 300px; text-align: center; }
+.card-figure img { display: block; width: 100%; height: auto; border-radius: 12px; box-shadow: 0 18px 40px rgba(0, 0, 0, .45); }
+.card-figure figcaption { font-size: var(--step--1); color: var(--haze); margin-top: .8rem; }
+.card-facts { margin: 0 0 1.6rem; border-top: 1px solid var(--line); }
+.card-facts > div { display: grid; grid-template-columns: 8.5rem 1fr; gap: .8rem; padding: .7rem 0; border-bottom: 1px solid var(--line); }
+.card-facts dt { color: var(--gold); font-size: var(--step--1); text-transform: uppercase; letter-spacing: .08em; padding-top: .2rem; }
+.card-facts dd { margin: 0; }
+.card-jump { display: flex; flex-wrap: wrap; gap: .6rem 1.2rem; font-size: var(--step--1); margin-bottom: 1rem; }
+.card-nav { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .8rem 1.4rem; margin-top: 2.6rem; padding-top: 1.4rem; border-top: 1px solid var(--line); font-size: var(--step--1); }
+.card-hub .narrow-inner { width: min(100%, 40rem); margin-inline: auto; }
+.card-hub h2 { margin-top: 2.4rem; text-align: center; }
+.card-grid { list-style: none; padding: 0; margin: 1.2rem 0 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.4rem 1rem; }
+.card-grid li { margin: 0; padding: 0; }
+.card-grid a { display: block; text-align: center; color: var(--parchment); text-decoration: none; }
+.card-grid img { display: block; width: 100%; height: auto; border-radius: 10px; box-shadow: 0 10px 26px rgba(0, 0, 0, .4); transition: transform .2s ease; }
+.card-grid a:hover img, .card-grid a:focus-visible img { transform: translateY(-4px); }
+.card-grid span { display: block; margin-top: .6rem; font-family: var(--serif); font-size: 1.15rem; }
+@media (min-width: 36rem) { .card-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 60rem) { .card-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+@media (min-width: 52rem) {
+  .card-article .card-figure { float: right; width: 15rem; margin: .3rem 0 1.5rem 2rem; }
+  .card-article h2 { clear: both; }
+}
+@media (prefers-reduced-motion: reduce) { .card-grid img { transition: none; } }
+
 /* ---------- 404 ---------- */
 .nf { padding: 4rem 0 var(--space); }
 .nf h1 { font-size: var(--step-3); }
