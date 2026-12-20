@@ -326,3 +326,12 @@ nav { display: flex; align-items: center; gap: 1.4rem; }
 @media (min-width: 52rem) { .footer-grid { grid-template-columns: 1fr 1.2fr 1fr; gap: 2.5rem; } }
 @media (min-width: 64rem) { .pair-item.promise { border-left: 0; padding-left: 0; } }
 .nw { white-space: nowrap; }
+
+/* ---------- tarot combinations ---------- */
+.combo-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; max-width: 26rem; margin: 0 auto 2rem; }
+.combo-pair figure { margin: 0; text-align: center; }
+.combo-pair img { display: block; width: 100%; height: auto; border-radius: 10px; box-shadow: 0 12px 30px rgba(0, 0, 0, .45); }
+.combo-pair figcaption { margin-top: .6rem; font-size: var(--step--1); }
+.combo-list { padding-left: 1.3rem; }
+.combo-list li { margin-bottom: .55rem; }
+.combo-list li::marker { color: var(--gold); }
