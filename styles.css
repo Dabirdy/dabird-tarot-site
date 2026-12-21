@@ -121,8 +121,9 @@ nav { display: flex; align-items: center; gap: 1.4rem; }
     radial-gradient(1px 1px at 52% 90%, #F3E9D6 50%, transparent 51%);
 }
 .hero-grid { position: relative; display: grid; gap: 1.5rem; }
-.hero h1 { font-size: var(--step-4); line-height: 1.04; margin-bottom: .45em; max-width: 14ch; }
-.hero-sub { font-size: 1.2rem; color: var(--haze); max-width: 30ch; margin-bottom: 1.6rem; }
+.hero h1 { font-size: var(--step-4); line-height: 1.04; margin-bottom: .45em; max-width: 16ch; }
+.hero-sub { font-size: 1.2rem; color: var(--haze); max-width: 36ch; margin-bottom: 1.6rem; }
+.eyebrow { font-size: var(--step--1); letter-spacing: .08em; text-transform: uppercase; color: var(--gold); margin: 0 0 .8rem; }
 .hero-trust { font-size: var(--step--1); color: var(--haze); margin: .9rem 0 0; }
 
 .spread { position: relative; height: 290px; margin-top: -.5rem; }
@@ -186,6 +187,14 @@ nav { display: flex; align-items: center; gap: 1.4rem; }
   .summary-text { margin: 0; }
   .facts { grid-template-columns: 1fr; margin: 0; border-top: 0; padding: .4rem 0 0 2.5rem; border-left: 1px solid var(--line); gap: 1rem; }
 }
+
+/* ---------- offer ---------- */
+.offer-frame { display: block !important; }
+.includes { list-style: none; padding: 0; margin: 1.2rem 0 1.8rem; display: grid; gap: .9rem; }
+.includes li { position: relative; padding-left: 1.9rem; font-size: 1.15rem; max-width: 52ch; }
+.includes li::before { content: "\263D"; position: absolute; left: 0; top: 0; color: var(--gold); font-size: 1.2rem; line-height: 1.5; }
+.includes strong { font-family: var(--serif); font-weight: 400; color: var(--gold); font-size: 1.25rem; }
+@media (min-width: 48rem) { .includes { grid-template-columns: 1fr 1fr; gap: 1.2rem 2.5rem; } }
 
 /* ---------- prose sections ---------- */
 .prose-section { padding: 0 0 var(--space); }
