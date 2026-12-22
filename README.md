@@ -7,7 +7,7 @@ A small static website for DaBird Tarot. It's plain HTML and CSS: no frameworks,
 | File | What it is |
 |---|---|
 | `index.html` | Home page (the landing page for the $33.33 Divine Love Reading) |
-| `recorded-energy-reading-by-email.html` | Guide article 1 |
+| `what-is-a-voice-note-tarot-reading.html` | Guide article 1 |
 | `questions-to-ask-tarot-about-love.html` | Guide article 2 |
 | `404.html` | "Page not found" page |
 | `styles.css` | The design for every page |
@@ -57,7 +57,7 @@ To switch to your own domain (for example `https://dabirdtarot.com`):
 | File | How many times it appears | Where |
 |---|---|---|
 | `index.html` | 18 | Comment at the top, canonical link, Open Graph and Twitter tags, JSON-LD data |
-| `recorded-energy-reading-by-email.html` | 11 | Same places as above |
+| `what-is-a-voice-note-tarot-reading.html` | 11 | Same places as above |
 | `questions-to-ask-tarot-about-love.html` | 11 | Same places as above |
 | `404.html` | 3 | Comment at the top, share-image tags |
 | `sitemap.xml` | 4 | Comment at the top, one per page |
