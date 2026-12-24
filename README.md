@@ -9,6 +9,7 @@ A small static website for DaBird Tarot. It's plain HTML and CSS: no frameworks,
 | `index.html` | Home page (the landing page for the $33.33 Divine Love Reading) |
 | `recorded-energy-reading-by-email.html` | Guide article 1 |
 | `questions-to-ask-tarot-about-love.html` | Guide article 2 |
+| `what-is-a-channeled-message.html` | Guide: what is a channeled message? (24 Dec 2026) |
 | `404.html` | "Page not found" page |
 | `styles.css` | The design for every page |
 | `fonts/` | The two typefaces (IM Fell English and Jost, both free Google Fonts), stored on the site so pages load fast |
@@ -59,6 +60,7 @@ To switch to your own domain (for example `https://dabirdtarot.com`):
 | `index.html` | 18 | Comment at the top, canonical link, Open Graph and Twitter tags, JSON-LD data |
 | `recorded-energy-reading-by-email.html` | 11 | Same places as above |
 | `questions-to-ask-tarot-about-love.html` | 11 | Same places as above |
+| `what-is-a-channeled-message.html` | 5 | Same places as above |
 | `404.html` | 3 | Comment at the top, share-image tags |
 | `sitemap.xml` | 4 | Comment at the top, one per page |
 | `robots.txt` | 2 | Comment at the top, sitemap line |
