@@ -327,7 +327,7 @@ def combo_page(k, by, ads, header, footer):
 
 def hub_page(cards, ads, header, footer, combos=()):
     url = f"{SITE}/tarot-card-meanings"
-    title = "Tarot Card Meanings: Upright, Reversed, Love | DaBird"
+    title = "Tarot Card Meanings: Upright, Reversed, Love | DaBird Tarot"
     desc = "Tarot card meanings in plain words: upright and reversed, love, feelings, work and money, shown with the Swallow and Moon Tarot, DaBird’s own deck."
     by = {c["slug"]: c for c in cards}
     items = [{"@type": "ListItem", "position": i + 1, "url": f"{SITE}/tarot-card-meanings/{c['slug']}",

@@ -67,6 +67,17 @@
   ],
   "redirects": [
     {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "dabird-tarot-site.vercel.app"
+        }
+      ],
+      "destination": "https://birdydamessanger.online/:path*",
+      "permanent": true
+    },
+    {
       "source": "/what-is-a-voice-note-tarot-reading",
       "destination": "/recorded-energy-reading-by-email",
       "permanent": true
